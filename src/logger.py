@@ -8,9 +8,14 @@ os.makedirs(logs_path,exist_ok=True)
 
 LOG_FILE_PATH=os.path.join(logs_path,LOG_FILE)
 
+# LOG_FILE = f"{datetime.now().strftime('%m_%d_%Y_%H_%M_%S')}.log"
+# os.makedirs("logs", exist_ok=True)
+# LOG_FILE_PATH = os.path.join("logs", LOG_FILE)
+
+
 logging.basicConfig(
     filename=LOG_FILE_PATH,
-    format="[ %(asctime)s] %(lineno)d %(name)s- %(levelname)s - %(name)s - %(message)s",
+    format="[ %(asctime)s] %(lineno)d %(name)s- %(levelname)s  - %(message)s",
     level=logging.INFO,
 
 )
